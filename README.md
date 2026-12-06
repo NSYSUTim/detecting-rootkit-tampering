@@ -2,15 +2,6 @@
 
 Uses eBPF to detect hidden or altered entries in Linux directory listings. The detector compares kernel, system-call, and library views and can recover differing entries, including replacements that leave the entry count unchanged.
 
-## Final report
-
-Latest capstone report (updated 2026-12 with the two operating-system evaluation matrix, the public-rootkit sample set, and verified related-work comparisons):
-
-- English — [PDF](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.pdf) · [Word](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.docx?raw=true)
-- 中文 — [PDF](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.pdf) · [Word](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.docx?raw=true)
-
-Earlier versions and provenance hashes are listed in [paper/final/](paper/final/README.md).
-
 ## Poster and slides
 
 - [Capstone poster (PPTX)](paper/presentations/Poster_Capstone_Project_EN.pptx?raw=true)

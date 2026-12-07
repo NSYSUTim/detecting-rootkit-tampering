@@ -4,10 +4,12 @@
 
 這一版依作者要求，將書面更新到與最終版簡報、海報與倉庫驗證資料一致，主要新增第二套作業系統 Ubuntu 26.04.1、核心 Linux 7.0 的主矩陣，七個公開 rootkit 樣本的結果與三個未能執行的樣本，檔案內容取回的核對，以及經查證後補正的相關方法比較。此版另依作者要求移除團隊貢獻表頁。中文版全文不含分號。
 
+2026-12-07 再更新一次。題目改為「Linux Rootkit 目錄項隱藏與竄改行為偵測：基於 eBPF 的跨層一致性檢查與 IBLT 差異還原」，英文為「Detecting Directory Entry Hiding and Tampering by Linux Rootkits: Cross-Layer Consistency Checking with eBPF and Difference Recovery Using IBLT」。圖 2-1 與圖 5-1 換成最終版，新增函式庫層延伸比對與名稱、檔案內容還原兩節，表 7-4 改列偵測率、觀測還原率與誤報率，緒論補上經查證的實際入侵報告，參考文獻 [44] 補齊作者。
+
 | 成品 | 下載 |
 |---|---|
-| 中文結案報告更新版 | [Word](Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.docx)，[PDF](Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.pdf) |
-| 英文結案報告更新版 | [Word](Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.docx)，[PDF](Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-01.pdf) |
+| 中文結案報告更新版 | [Word](Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.docx)，[PDF](Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.pdf) |
+| 英文結案報告更新版 | [Word](Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.docx)，[PDF](Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.pdf) |
 
 以下保留先前 2026-11 的結案成品與其雜湊記錄。
 

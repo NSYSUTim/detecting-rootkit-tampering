@@ -1,0 +1,941 @@
+{
+  "capacity_audit": [
+    {
+      "file": "pilot/attempt_01/visible_00064/trace/raw/calibration_000.events.json",
+      "events": 68400,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_00064/trace/raw/normal_measured_000.events.json",
+      "events": 68400,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_00064/trace/raw/hiding_measured_000.events.json",
+      "events": 91200,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 276,
+          "enter_median": 276.0,
+          "enter_max": 276,
+          "return_min": 276,
+          "return_median": 276.0,
+          "return_max": 276,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 130,
+          "enter_median": 130.0,
+          "enter_max": 130,
+          "return_min": 130,
+          "return_median": 130.0,
+          "return_max": 130,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_00512/trace/raw/calibration_000.events.json",
+      "events": 247600,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_00512/trace/raw/normal_measured_000.events.json",
+      "events": 247600,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_00512/trace/raw/hiding_measured_000.events.json",
+      "events": 360000,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 1172,
+          "enter_median": 1172.0,
+          "enter_max": 1172,
+          "return_min": 1172,
+          "return_median": 1172.0,
+          "return_max": 1172,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 578,
+          "enter_median": 578.0,
+          "enter_max": 578,
+          "return_min": 578,
+          "return_median": 578.0,
+          "return_max": 578,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_04096/trace/raw/calibration_000.events.json",
+      "events": 928711,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 15,
+          "enter_median": 15.0,
+          "enter_max": 15,
+          "return_min": 15,
+          "return_median": 15.0,
+          "return_max": 15,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 1616,
+          "enter_median": 4184.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 59
+        },
+        "verify_dirent_name": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 47,
+          "enter_median": 47.0,
+          "enter_max": 47,
+          "return_min": 47,
+          "return_median": 47.0,
+          "return_max": 47,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_04096/trace/raw/normal_measured_000.events.json",
+      "events": 938692,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 15,
+          "enter_median": 15.0,
+          "enter_max": 15,
+          "return_min": 15,
+          "return_median": 15.0,
+          "return_max": 15,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 1832,
+          "enter_median": 4184.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 59
+        },
+        "verify_dirent_name": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 47,
+          "enter_median": 47.0,
+          "enter_max": 47,
+          "return_min": 47,
+          "return_median": 47.0,
+          "return_max": 47,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_01/visible_04096/trace/raw/hiding_measured_000.events.json",
+      "events": 1028778,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 15,
+          "enter_median": 15.0,
+          "enter_max": 15,
+          "return_min": 15,
+          "return_median": 15.0,
+          "return_max": 15,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 1024,
+          "enter_median": 3538.5,
+          "enter_max": 8352,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 8352,
+          "unpaired_pids": 80
+        },
+        "verify_dirent_name": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 4168,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4168,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 47,
+          "enter_median": 47.0,
+          "enter_max": 47,
+          "return_min": 47,
+          "return_median": 47.0,
+          "return_max": 47,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_00064/trace/raw/calibration_000.events.json",
+      "events": 68400,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_00064/trace/raw/normal_measured_000.events.json",
+      "events": 68400,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 146,
+          "enter_median": 146.0,
+          "enter_max": 146,
+          "return_min": 146,
+          "return_median": 146.0,
+          "return_max": 146,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_00064/trace/raw/hiding_measured_000.events.json",
+      "events": 91200,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 276,
+          "enter_median": 276.0,
+          "enter_max": 276,
+          "return_min": 276,
+          "return_median": 276.0,
+          "return_max": 276,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 130,
+          "enter_median": 130.0,
+          "enter_max": 130,
+          "return_min": 130,
+          "return_median": 130.0,
+          "return_max": 130,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_00512/trace/raw/calibration_000.events.json",
+      "events": 247600,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_00512/trace/raw/normal_measured_000.events.json",
+      "events": 247600,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 594,
+          "enter_median": 594.0,
+          "enter_max": 594,
+          "return_min": 594,
+          "return_median": 594.0,
+          "return_max": 594,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_00512/trace/raw/hiding_measured_000.events.json",
+      "events": 360000,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 9,
+          "enter_median": 9.0,
+          "enter_max": 9,
+          "return_min": 9,
+          "return_median": 9.0,
+          "return_max": 9,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 1172,
+          "enter_median": 1172.0,
+          "enter_max": 1172,
+          "return_min": 1172,
+          "return_median": 1172.0,
+          "return_max": 1172,
+          "unpaired_pids": 0
+        },
+        "verify_dirent_name": {
+          "enter_min": 578,
+          "enter_median": 578.0,
+          "enter_max": 578,
+          "return_min": 578,
+          "return_median": 578.0,
+          "return_max": 578,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 41,
+          "enter_median": 41.0,
+          "enter_max": 41,
+          "return_min": 41,
+          "return_median": 41.0,
+          "return_max": 41,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_04096/trace/raw/calibration_000.events.json",
+      "events": 912121,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 15,
+          "enter_median": 15.0,
+          "enter_max": 15,
+          "return_min": 15,
+          "return_median": 15.0,
+          "return_max": 15,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 674,
+          "enter_median": 4184.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 59
+        },
+        "verify_dirent_name": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 47,
+          "enter_median": 47.0,
+          "enter_max": 47,
+          "return_min": 47,
+          "return_median": 47.0,
+          "return_max": 47,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_04096/trace/raw/normal_measured_000.events.json",
+      "events": 922595,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 15,
+          "enter_median": 15.0,
+          "enter_max": 15,
+          "return_min": 15,
+          "return_median": 15.0,
+          "return_max": 15,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 1210,
+          "enter_median": 4184.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 59
+        },
+        "verify_dirent_name": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 4184,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4184,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 47,
+          "enter_median": 47.0,
+          "enter_max": 47,
+          "return_min": 47,
+          "return_median": 47.0,
+          "return_max": 47,
+          "unpaired_pids": 0
+        }
+      }
+    },
+    {
+      "file": "pilot/attempt_02/visible_04096/trace/raw/hiding_measured_000.events.json",
+      "events": 1034052,
+      "pids": 100,
+      "summary": {
+        "iterate_dir": {
+          "enter_min": 15,
+          "enter_median": 15.0,
+          "enter_max": 15,
+          "return_min": 15,
+          "return_median": 15.0,
+          "return_max": 15,
+          "unpaired_pids": 0
+        },
+        "dcache_readdir": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 0,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 0,
+          "unpaired_pids": 0
+        },
+        "filldir64": {
+          "enter_min": 840,
+          "enter_median": 3481.0,
+          "enter_max": 8352,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 8352,
+          "unpaired_pids": 80
+        },
+        "verify_dirent_name": {
+          "enter_min": 0,
+          "enter_median": 0.0,
+          "enter_max": 4168,
+          "return_min": 0,
+          "return_median": 0.0,
+          "return_max": 4168,
+          "unpaired_pids": 0
+        },
+        "touch_atime": {
+          "enter_min": 47,
+          "enter_median": 47.0,
+          "enter_max": 47,
+          "return_min": 47,
+          "return_median": 47.0,
+          "return_max": 47,
+          "unpaired_pids": 0
+        }
+      }
+    }
+  ],
+  "interrupted_pilot_pids": []
+}

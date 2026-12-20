@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-20T18:23:36.701228+00:00",
+  "pilot_attempt": 4,
+  "config_sha256": "4efe37835f73db740046b8fea80c07cc95003b2c56512db5aa5d8f07bd9b7570",
+  "manifest_sha256": "0aef4fa1437f434cab09c60989231623e3c71098cc5a73159eea680ce6c2bd6b",
+  "pilot": {
+    "status": "complete",
+    "pilot": true,
+    "boot_index": 2,
+    "boot_id": "de14cd37-b861-4339-a4a7-5cd81d6b4013",
+    "measured": 12,
+    "warmup": 12,
+    "completed_utc": "2026-12-20T18:23:17.241869+00:00"
+  },
+  "boot_settle_seconds": 30,
+  "host_driver_sha256": "9d29d04bb4b308a468b0600ff453d75303c5e8e31c0c66d620f8321ce766e152"
+}

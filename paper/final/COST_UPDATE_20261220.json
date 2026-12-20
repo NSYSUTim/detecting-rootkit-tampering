@@ -1,0 +1,24 @@
+{
+  "base_commit": "f8637d2ffca4e6b5540f8a17faef58c7b967591c",
+  "base_docx_blob": "64d93021968f6278520c57a078fb3016bf1edb9c",
+  "changes": [
+    "7.5.5 and tables 7-10 through 7-12",
+    "startup, baseline and check boundaries",
+    "Decloaker no-alert result and default Trace capacity limit",
+    "conclusion, limitations and current page locators"
+  ],
+  "files": {
+    "Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-20.docx": {
+      "bytes": 3351537,
+      "sha256": "7d599b137998ac78a07b67846c6113bfd0be479326caa4f427da49483f1f01e9"
+    },
+    "Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-20.pdf": {
+      "bytes": 1308850,
+      "sha256": "4305c77c040d6656bf6b555a5439acfb4aa3a8ae891af1a4efe0e376e3637985"
+    }
+  },
+  "preserved_parts_except": [
+    "word/document.xml"
+  ],
+  "public_timing_json_records": 1344
+}

@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "syntax_checked_files": 18,
+  "successful_event_tokens_equal_after_removing_failure_counter": true,
+  "intended_collector_pid_binding_verified": true,
+  "original_kernel_sha256": "e87200a1a6b04be54bb1a3e05cc933d103d7668eb1bafec303952f3ca19f7f95",
+  "measured_kernel_sha256": "bcf67b8f7b83deb48de690bbe92cd3e069987ab6b7dbb8c3b87a4e6bfd3b1722",
+  "source_manifest_sha256": "0aef4fa1437f434cab09c60989231623e3c71098cc5a73159eea680ce6c2bd6b"
+}

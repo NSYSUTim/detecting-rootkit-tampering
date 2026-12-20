@@ -1,12 +1,9 @@
-# 最終結案報告與海報
+# 結案報告與比較資料
 
-公開版沿用作者於 2026-11-09 提供的結案成品。英文海報的結果區於 2026-11-19 更新，明列告警率與完整目標還原率的試次分母。
+最新中文書面於 2026-12-20 補入三方法共同條件成本比較，新增啟動、正常基準建立、每次檢查與告警結果三張表，並更新限制和結論。英文維持 2026-12-07 版。
 
-| 最終成品 | 檔案 |
-|---|---|
-| 中文結案報告 | [Word](final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang.docx) |
-| 英文結案報告 | [Word，修正分頁版](final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang.docx) |
-| 英文結案報告 PDF | [PDF，48 頁](final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang.pdf) |
-| 英文海報 | [PowerPoint，1 張投影片](final/Poster_EN_B123245021_Wei-Ting_Chiang.pptx) |
+- 中文：[Word](final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-20.docx)、[PDF](final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-20.pdf)
+- 英文：[Word](final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.docx)、[PDF](final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.pdf)
+- [比較結果與可重算記錄](../comparison/three_method_cost_20261220/README.md)
 
-原檔對應與 SHA-256 見 [SOURCE_FILES.json](final/SOURCE_FILES.json)，發布核對見[紀錄](../docs/FINAL_REPORT_PUBLICATION_20261109.json)。
+先前版本及來源雜湊保留在 [final/README.md](final/README.md)。

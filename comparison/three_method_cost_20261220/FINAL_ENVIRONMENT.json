@@ -1,0 +1,7 @@
+{
+  "hostname": "kicba-lab",
+  "kernel": "6.8.0-138-generic",
+  "research_modules": [],
+  "kprobe_events": "",
+  "uprobe_events": ""
+}

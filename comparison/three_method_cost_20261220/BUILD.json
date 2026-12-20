@@ -1,0 +1,10 @@
+{
+  "kernel": "6.8.0-138-generic",
+  "gcc": "gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0\nCopyright (C) 2021 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "compile_stdout": "",
+  "compile_stderr": "",
+  "probe_sha256": "472e09c5a7d2679d87ee37ca21b68f7266ca62f473e693814155e1e1b3f2f2f0",
+  "module_sha256": "0853dace8cbb10cebee96a989121accb09a1f15356c27af15b7ce3f9becad4e9",
+  "decloaker_sha256": "a275fea94173b48bb15bab215965cbf2cce76e12137f27248bb60696864428ca",
+  "source_manifest_sha256": "0aef4fa1437f434cab09c60989231623e3c71098cc5a73159eea680ce6c2bd6b"
+}

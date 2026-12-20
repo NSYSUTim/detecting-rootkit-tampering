@@ -1,0 +1,1285 @@
+{
+  "config": {
+    "revision": "three-method-cost-r2-quality-gated-20261220",
+    "kernel": "6.8.0-138-generic",
+    "hostname": "kicba-lab",
+    "boots": 3,
+    "visible_counts": [
+      64,
+      512
+    ],
+    "excluded_capacity_diagnostic_visible_counts": [
+      4096
+    ],
+    "target_count": 16,
+    "filename_length": 24,
+    "states": [
+      "normal",
+      "hiding"
+    ],
+    "methods": [
+      "ours",
+      "trace",
+      "decloaker"
+    ],
+    "warmups": 3,
+    "repetitions": 10,
+    "trace_iterations": 100,
+    "trace_training_batches": 50,
+    "trace_grouping": "fun",
+    "trace_quantiles": 9,
+    "trace_alpha": 0.05,
+    "trace_ring_pages_per_probe": 1024,
+    "trace_reserve_failure_counter": true,
+    "buffer_size": 65536,
+    "iblt_cells": 256,
+    "seed": 20261220,
+    "rest_seconds": 0.05,
+    "request_timeout_seconds": 240,
+    "decloaker_sha256": "a275fea94173b48bb15bab215965cbf2cce76e12137f27248bb60696864428ca"
+  },
+  "boot_details": [
+    {
+      "boot_index": 1,
+      "boot_id": "08d92548-763f-4569-b2c9-51cca19a6ec2",
+      "meminfo": [
+        "MemTotal:        4008984 kB",
+        "MemFree:         3486268 kB",
+        "MemAvailable:    3518528 kB"
+      ]
+    },
+    {
+      "boot_index": 2,
+      "boot_id": "eec81a89-b64f-44cd-b784-c5f650db2e26",
+      "meminfo": [
+        "MemTotal:        4008984 kB",
+        "MemFree:         3508820 kB",
+        "MemAvailable:    3542136 kB"
+      ]
+    },
+    {
+      "boot_index": 3,
+      "boot_id": "af17c8f0-8ae3-48d6-a990-0a478d35ea11",
+      "meminfo": [
+        "MemTotal:        4008980 kB",
+        "MemFree:         3489748 kB",
+        "MemAvailable:    3524596 kB"
+      ]
+    }
+  ],
+  "conditions": [
+    {
+      "method": "ours",
+      "visible": 64,
+      "total_files": 80,
+      "state": "normal",
+      "check_ms": {
+        "n": 30,
+        "median": 7.4889399999999995,
+        "p95": 8.330247,
+        "min": 6.845604,
+        "max": 9.356517
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 7.4889399999999995,
+        "p95": 8.330247,
+        "min": 6.845604,
+        "max": 9.356517
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 6.0285,
+        "p95": 7.14,
+        "min": 5.577,
+        "max": 8.442
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 1.7255,
+        "p95": 2.336,
+        "min": 1.573,
+        "max": 2.371
+      },
+      "alarms": 0,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 7.501089,
+        "2": 7.477902,
+        "3": 7.4803395
+      }
+    },
+    {
+      "method": "ours",
+      "visible": 64,
+      "total_files": 80,
+      "state": "hiding",
+      "check_ms": {
+        "n": 30,
+        "median": 8.541544,
+        "p95": 12.327394,
+        "min": 7.632337,
+        "max": 13.236473
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 8.541544,
+        "p95": 12.327394,
+        "min": 7.632337,
+        "max": 13.236473
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 7.1845,
+        "p95": 11.061,
+        "min": 6.422,
+        "max": 11.818
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 1.8635000000000002,
+        "p95": 2.437,
+        "min": 1.673,
+        "max": 2.509
+      },
+      "alarms": 30,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 8.737751,
+        "2": 8.5608175,
+        "3": 8.3318775
+      }
+    },
+    {
+      "method": "trace",
+      "visible": 64,
+      "total_files": 80,
+      "state": "normal",
+      "check_ms": {
+        "n": 30,
+        "median": 1099.776026,
+        "p95": 1176.392612,
+        "min": 1026.703805,
+        "max": 1361.788569
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 1099.776026,
+        "p95": 1176.392612,
+        "min": 1026.703805,
+        "max": 1361.788569
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 1088.114,
+        "p95": 1165.073,
+        "min": 1010.777,
+        "max": 1368.825
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 254.594,
+        "p95": 290.809,
+        "min": 238.411,
+        "max": 312.656
+      },
+      "alarms": 15,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 1091.514396,
+        "2": 1123.532579,
+        "3": 1076.510779
+      }
+    },
+    {
+      "method": "trace",
+      "visible": 64,
+      "total_files": 80,
+      "state": "hiding",
+      "check_ms": {
+        "n": 30,
+        "median": 1321.229925,
+        "p95": 1593.678467,
+        "min": 1248.727672,
+        "max": 1599.795715
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 1321.229925,
+        "p95": 1593.678467,
+        "min": 1248.727672,
+        "max": 1599.795715
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 1290.571,
+        "p95": 1551.009,
+        "min": 1222.2,
+        "max": 1589.84
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 279.25300000000004,
+        "p95": 316.878,
+        "min": 261.237,
+        "max": 323.146
+      },
+      "alarms": 30,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 1319.2056825,
+        "2": 1310.1436055,
+        "3": 1365.631874
+      }
+    },
+    {
+      "method": "decloaker",
+      "visible": 64,
+      "total_files": 80,
+      "state": "normal",
+      "check_ms": {
+        "n": 30,
+        "median": 173.013305,
+        "p95": 216.468188,
+        "min": 160.917824,
+        "max": 296.034983
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 476.7970855,
+        "p95": 542.970185,
+        "min": 454.986228,
+        "max": 587.420215
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 303.46480299999996,
+        "p95": 333.132862,
+        "min": 283.152291,
+        "max": 343.476567
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 1.162,
+        "p95": 1.324,
+        "min": 0.952,
+        "max": 1.344
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 588.779,
+        "p95": 669.031,
+        "min": 556.316,
+        "max": 712.142
+      },
+      "alarms": 0,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 170.3054735,
+        "2": 183.8882275,
+        "3": 172.208922
+      }
+    },
+    {
+      "method": "decloaker",
+      "visible": 64,
+      "total_files": 80,
+      "state": "hiding",
+      "check_ms": {
+        "n": 30,
+        "median": 175.76695899999999,
+        "p95": 201.717954,
+        "min": 161.001404,
+        "max": 301.161222
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 476.6355335,
+        "p95": 514.395906,
+        "min": 447.134016,
+        "max": 620.21008
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 298.41206750000003,
+        "p95": 320.318722,
+        "min": 279.83922,
+        "max": 324.319744
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 1.2105000000000001,
+        "p95": 1.461,
+        "min": 1.082,
+        "max": 1.495
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 587.51,
+        "p95": 642.468,
+        "min": 555.857,
+        "max": 751.972
+      },
+      "alarms": 0,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 172.913631,
+        "2": 179.1044395,
+        "3": 179.974299
+      }
+    },
+    {
+      "method": "ours",
+      "visible": 512,
+      "total_files": 528,
+      "state": "normal",
+      "check_ms": {
+        "n": 30,
+        "median": 8.435848499999999,
+        "p95": 12.917053,
+        "min": 7.823154,
+        "max": 13.18413
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 8.435848499999999,
+        "p95": 12.917053,
+        "min": 7.823154,
+        "max": 13.18413
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 6.6579999999999995,
+        "p95": 10.089,
+        "min": 5.93,
+        "max": 10.702
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 2.3739999999999997,
+        "p95": 3.388,
+        "min": 2.188,
+        "max": 3.423
+      },
+      "alarms": 0,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 8.3308895,
+        "2": 8.7671155,
+        "3": 8.438964
+      }
+    },
+    {
+      "method": "ours",
+      "visible": 512,
+      "total_files": 528,
+      "state": "hiding",
+      "check_ms": {
+        "n": 30,
+        "median": 10.194764500000002,
+        "p95": 12.374525,
+        "min": 9.406265,
+        "max": 12.659018
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 10.194764500000002,
+        "p95": 12.374525,
+        "min": 9.406265,
+        "max": 12.659018
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 7.5865,
+        "p95": 9.247,
+        "min": 6.8,
+        "max": 9.935
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 3.0945,
+        "p95": 3.997,
+        "min": 2.947,
+        "max": 4.145
+      },
+      "alarms": 30,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 10.4972265,
+        "2": 10.25985,
+        "3": 9.989998
+      }
+    },
+    {
+      "method": "trace",
+      "visible": 512,
+      "total_files": 528,
+      "state": "normal",
+      "check_ms": {
+        "n": 30,
+        "median": 2754.9100555,
+        "p95": 2997.059684,
+        "min": 2683.682107,
+        "max": 3054.100106
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 2754.9100555,
+        "p95": 2997.059684,
+        "min": 2683.682107,
+        "max": 3054.100106
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 2743.6065,
+        "p95": 2983.237,
+        "min": 2665.59,
+        "max": 3048.27
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 410.06600000000003,
+        "p95": 438.381,
+        "min": 391.499,
+        "max": 468.646
+      },
+      "alarms": 18,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 2736.7352785,
+        "2": 2736.0664455,
+        "3": 2761.029007
+      }
+    },
+    {
+      "method": "trace",
+      "visible": 512,
+      "total_files": 528,
+      "state": "hiding",
+      "check_ms": {
+        "n": 30,
+        "median": 3757.137295,
+        "p95": 4114.486533,
+        "min": 3669.91577,
+        "max": 4133.249797
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 3757.137295,
+        "p95": 4114.486533,
+        "min": 3669.91577,
+        "max": 4133.249797
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 0.0,
+        "p95": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 3733.9035,
+        "p95": 4091.13,
+        "min": 3645.696,
+        "max": 4094.99
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 507.869,
+        "p95": 530.46,
+        "min": 482.897,
+        "max": 541.051
+      },
+      "alarms": 30,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 3767.8046285,
+        "2": 3755.85929,
+        "3": 3737.881666
+      }
+    },
+    {
+      "method": "decloaker",
+      "visible": 512,
+      "total_files": 528,
+      "state": "normal",
+      "check_ms": {
+        "n": 30,
+        "median": 1109.0786935,
+        "p95": 1185.520093,
+        "min": 1048.61097,
+        "max": 1248.552908
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 1408.9784675,
+        "p95": 1508.72768,
+        "min": 1335.48024,
+        "max": 1543.947381
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 294.8019905,
+        "p95": 335.910071,
+        "min": 277.101345,
+        "max": 345.72991
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 1.2135,
+        "p95": 1.47,
+        "min": 0.984,
+        "max": 1.729
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 1815.1525,
+        "p95": 1922.263,
+        "min": 1740.908,
+        "max": 2007.109
+      },
+      "alarms": 0,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 1109.8733385,
+        "2": 1114.888739,
+        "3": 1104.754272
+      }
+    },
+    {
+      "method": "decloaker",
+      "visible": 512,
+      "total_files": 528,
+      "state": "hiding",
+      "check_ms": {
+        "n": 30,
+        "median": 1121.0035665,
+        "p95": 1306.467747,
+        "min": 1061.11261,
+        "max": 1478.826967
+      },
+      "request_ms": {
+        "n": 30,
+        "median": 1422.9193805,
+        "p95": 1633.626545,
+        "min": 1352.543495,
+        "max": 1778.253633
+      },
+      "startup_ms": {
+        "n": 30,
+        "median": 296.11116300000003,
+        "p95": 332.115176,
+        "min": 283.879185,
+        "max": 335.704586
+      },
+      "observer_cpu_ms": {
+        "n": 30,
+        "median": 1.157,
+        "p95": 1.361,
+        "min": 0.97,
+        "max": 1.611
+      },
+      "children_cpu_ms": {
+        "n": 30,
+        "median": 1831.524,
+        "p95": 2114.065,
+        "min": 1737.88,
+        "max": 2286.569
+      },
+      "alarms": 0,
+      "valid": 30,
+      "boot_medians_ms": {
+        "1": 1151.1438145,
+        "2": 1095.4811185,
+        "3": 1146.552059
+      }
+    }
+  ],
+  "startups": [
+    {
+      "method": "ours",
+      "visible": 64,
+      "startup_ms": {
+        "n": 3,
+        "median": 2563.217344,
+        "p95": 2624.639358,
+        "min": 2169.965361,
+        "max": 2624.639358
+      },
+      "charged": "once per observer session"
+    },
+    {
+      "method": "trace",
+      "visible": 64,
+      "startup_ms": {
+        "n": 3,
+        "median": 8314.658164,
+        "p95": 8461.798683,
+        "min": 7875.649621,
+        "max": 8461.798683
+      },
+      "charged": "once per observer session"
+    },
+    {
+      "method": "decloaker",
+      "visible": 64,
+      "startup_ms": {
+        "n": 60,
+        "median": 300.10292400000003,
+        "p95": 324.319744,
+        "min": 279.83922,
+        "max": 343.476567
+      },
+      "charged": "every request"
+    },
+    {
+      "method": "ours",
+      "visible": 512,
+      "startup_ms": {
+        "n": 3,
+        "median": 2076.415028,
+        "p95": 2109.823167,
+        "min": 2065.961702,
+        "max": 2109.823167
+      },
+      "charged": "once per observer session"
+    },
+    {
+      "method": "trace",
+      "visible": 512,
+      "startup_ms": {
+        "n": 3,
+        "median": 7209.515821,
+        "p95": 7248.003045,
+        "min": 7171.96689,
+        "max": 7248.003045
+      },
+      "charged": "once per observer session"
+    },
+    {
+      "method": "decloaker",
+      "visible": 512,
+      "startup_ms": {
+        "n": 60,
+        "median": 295.70528,
+        "p95": 332.115176,
+        "min": 277.101345,
+        "max": 345.72991
+      },
+      "charged": "every request"
+    }
+  ],
+  "trace_baselines": [
+    {
+      "visible": 64,
+      "batches_per_model": 50,
+      "acquisition_ms": {
+        "n": 3,
+        "median": 54828.390307,
+        "p95": 55472.775879,
+        "min": 54275.137176,
+        "max": 55472.775879
+      },
+      "fit_ms": {
+        "n": 3,
+        "median": 4.685764,
+        "p95": 4.844145,
+        "min": 4.581911,
+        "max": 4.844145
+      },
+      "total_ms": {
+        "n": 3,
+        "median": 54832.972218,
+        "p95": 55477.620024,
+        "min": 54279.82294,
+        "max": 55477.620024
+      }
+    },
+    {
+      "visible": 512,
+      "batches_per_model": 50,
+      "acquisition_ms": {
+        "n": 3,
+        "median": 138292.832718,
+        "p95": 139766.03019,
+        "min": 138143.414239,
+        "max": 139766.03019
+      },
+      "fit_ms": {
+        "n": 3,
+        "median": 2.339123,
+        "p95": 2.466712,
+        "min": 2.27524,
+        "max": 2.466712
+      },
+      "total_ms": {
+        "n": 3,
+        "median": 138295.107958,
+        "p95": 139768.369313,
+        "min": 138145.880951,
+        "max": 139768.369313
+      }
+    }
+  ],
+  "boot_medians": [
+    {
+      "visible": 64,
+      "method": "ours",
+      "state": "normal",
+      "boot_index": 1,
+      "median_ms": 7.501089
+    },
+    {
+      "visible": 64,
+      "method": "ours",
+      "state": "normal",
+      "boot_index": 2,
+      "median_ms": 7.477902
+    },
+    {
+      "visible": 64,
+      "method": "ours",
+      "state": "normal",
+      "boot_index": 3,
+      "median_ms": 7.4803395
+    },
+    {
+      "visible": 64,
+      "method": "ours",
+      "state": "hiding",
+      "boot_index": 1,
+      "median_ms": 8.737751
+    },
+    {
+      "visible": 64,
+      "method": "ours",
+      "state": "hiding",
+      "boot_index": 2,
+      "median_ms": 8.5608175
+    },
+    {
+      "visible": 64,
+      "method": "ours",
+      "state": "hiding",
+      "boot_index": 3,
+      "median_ms": 8.3318775
+    },
+    {
+      "visible": 64,
+      "method": "trace",
+      "state": "normal",
+      "boot_index": 1,
+      "median_ms": 1091.514396
+    },
+    {
+      "visible": 64,
+      "method": "trace",
+      "state": "normal",
+      "boot_index": 2,
+      "median_ms": 1123.532579
+    },
+    {
+      "visible": 64,
+      "method": "trace",
+      "state": "normal",
+      "boot_index": 3,
+      "median_ms": 1076.510779
+    },
+    {
+      "visible": 64,
+      "method": "trace",
+      "state": "hiding",
+      "boot_index": 1,
+      "median_ms": 1319.2056825
+    },
+    {
+      "visible": 64,
+      "method": "trace",
+      "state": "hiding",
+      "boot_index": 2,
+      "median_ms": 1310.1436055
+    },
+    {
+      "visible": 64,
+      "method": "trace",
+      "state": "hiding",
+      "boot_index": 3,
+      "median_ms": 1365.631874
+    },
+    {
+      "visible": 64,
+      "method": "decloaker",
+      "state": "normal",
+      "boot_index": 1,
+      "median_ms": 170.3054735
+    },
+    {
+      "visible": 64,
+      "method": "decloaker",
+      "state": "normal",
+      "boot_index": 2,
+      "median_ms": 183.8882275
+    },
+    {
+      "visible": 64,
+      "method": "decloaker",
+      "state": "normal",
+      "boot_index": 3,
+      "median_ms": 172.208922
+    },
+    {
+      "visible": 64,
+      "method": "decloaker",
+      "state": "hiding",
+      "boot_index": 1,
+      "median_ms": 172.913631
+    },
+    {
+      "visible": 64,
+      "method": "decloaker",
+      "state": "hiding",
+      "boot_index": 2,
+      "median_ms": 179.1044395
+    },
+    {
+      "visible": 64,
+      "method": "decloaker",
+      "state": "hiding",
+      "boot_index": 3,
+      "median_ms": 179.974299
+    },
+    {
+      "visible": 512,
+      "method": "ours",
+      "state": "normal",
+      "boot_index": 1,
+      "median_ms": 8.3308895
+    },
+    {
+      "visible": 512,
+      "method": "ours",
+      "state": "normal",
+      "boot_index": 2,
+      "median_ms": 8.7671155
+    },
+    {
+      "visible": 512,
+      "method": "ours",
+      "state": "normal",
+      "boot_index": 3,
+      "median_ms": 8.438964
+    },
+    {
+      "visible": 512,
+      "method": "ours",
+      "state": "hiding",
+      "boot_index": 1,
+      "median_ms": 10.4972265
+    },
+    {
+      "visible": 512,
+      "method": "ours",
+      "state": "hiding",
+      "boot_index": 2,
+      "median_ms": 10.25985
+    },
+    {
+      "visible": 512,
+      "method": "ours",
+      "state": "hiding",
+      "boot_index": 3,
+      "median_ms": 9.989998
+    },
+    {
+      "visible": 512,
+      "method": "trace",
+      "state": "normal",
+      "boot_index": 1,
+      "median_ms": 2736.7352785
+    },
+    {
+      "visible": 512,
+      "method": "trace",
+      "state": "normal",
+      "boot_index": 2,
+      "median_ms": 2736.0664455
+    },
+    {
+      "visible": 512,
+      "method": "trace",
+      "state": "normal",
+      "boot_index": 3,
+      "median_ms": 2761.029007
+    },
+    {
+      "visible": 512,
+      "method": "trace",
+      "state": "hiding",
+      "boot_index": 1,
+      "median_ms": 3767.8046285
+    },
+    {
+      "visible": 512,
+      "method": "trace",
+      "state": "hiding",
+      "boot_index": 2,
+      "median_ms": 3755.85929
+    },
+    {
+      "visible": 512,
+      "method": "trace",
+      "state": "hiding",
+      "boot_index": 3,
+      "median_ms": 3737.881666
+    },
+    {
+      "visible": 512,
+      "method": "decloaker",
+      "state": "normal",
+      "boot_index": 1,
+      "median_ms": 1109.8733385
+    },
+    {
+      "visible": 512,
+      "method": "decloaker",
+      "state": "normal",
+      "boot_index": 2,
+      "median_ms": 1114.888739
+    },
+    {
+      "visible": 512,
+      "method": "decloaker",
+      "state": "normal",
+      "boot_index": 3,
+      "median_ms": 1104.754272
+    },
+    {
+      "visible": 512,
+      "method": "decloaker",
+      "state": "hiding",
+      "boot_index": 1,
+      "median_ms": 1151.1438145
+    },
+    {
+      "visible": 512,
+      "method": "decloaker",
+      "state": "hiding",
+      "boot_index": 2,
+      "median_ms": 1095.4811185
+    },
+    {
+      "visible": 512,
+      "method": "decloaker",
+      "state": "hiding",
+      "boot_index": 3,
+      "median_ms": 1146.552059
+    }
+  ],
+  "paired_block_ratios": [
+    {
+      "visible": 64,
+      "state": "normal",
+      "boot_index": 1,
+      "trace_to_ours_check": 145.51412414917354,
+      "decloaker_to_ours_check": 22.704099831371153
+    },
+    {
+      "visible": 64,
+      "state": "normal",
+      "boot_index": 2,
+      "trace_to_ours_check": 150.2470317209292,
+      "decloaker_to_ours_check": 24.590884916651756
+    },
+    {
+      "visible": 64,
+      "state": "normal",
+      "boot_index": 3,
+      "trace_to_ours_check": 143.91202150651048,
+      "decloaker_to_ours_check": 23.0215382603958
+    },
+    {
+      "visible": 64,
+      "state": "hiding",
+      "boot_index": 1,
+      "trace_to_ours_check": 150.97771526105518,
+      "decloaker_to_ours_check": 19.789260531686015
+    },
+    {
+      "visible": 64,
+      "state": "hiding",
+      "boot_index": 2,
+      "trace_to_ours_check": 153.03954388701777,
+      "decloaker_to_ours_check": 20.92141778515895
+    },
+    {
+      "visible": 64,
+      "state": "hiding",
+      "boot_index": 3,
+      "trace_to_ours_check": 163.9044589889854,
+      "decloaker_to_ours_check": 21.600689520459227
+    },
+    {
+      "visible": 512,
+      "state": "normal",
+      "boot_index": 1,
+      "trace_to_ours_check": 328.5045706703948,
+      "decloaker_to_ours_check": 133.22386985207282
+    },
+    {
+      "visible": 512,
+      "state": "normal",
+      "boot_index": 2,
+      "trace_to_ours_check": 312.08285615719336,
+      "decloaker_to_ours_check": 127.16710975234672
+    },
+    {
+      "visible": 512,
+      "state": "normal",
+      "boot_index": 3,
+      "trace_to_ours_check": 327.17629877316693,
+      "decloaker_to_ours_check": 130.91112510966985
+    },
+    {
+      "visible": 512,
+      "state": "hiding",
+      "boot_index": 1,
+      "trace_to_ours_check": 358.93334572708324,
+      "decloaker_to_ours_check": 109.66171059565114
+    },
+    {
+      "visible": 512,
+      "state": "hiding",
+      "boot_index": 2,
+      "trace_to_ours_check": 366.0735088719621,
+      "decloaker_to_ours_check": 106.77359985769773
+    },
+    {
+      "visible": 512,
+      "state": "hiding",
+      "boot_index": 3,
+      "trace_to_ours_check": 374.1624038363171,
+      "decloaker_to_ours_check": 114.76999885285264
+    }
+  ],
+  "method_orders": [
+    [
+      {
+        "visible": 64,
+        "methods": [
+          "trace",
+          "decloaker",
+          "ours"
+        ],
+        "states": [
+          "normal",
+          "hiding"
+        ]
+      },
+      {
+        "visible": 512,
+        "methods": [
+          "trace",
+          "ours",
+          "decloaker"
+        ],
+        "states": [
+          "normal",
+          "hiding"
+        ]
+      }
+    ],
+    [
+      {
+        "visible": 64,
+        "methods": [
+          "ours",
+          "decloaker",
+          "trace"
+        ],
+        "states": [
+          "hiding",
+          "normal"
+        ]
+      },
+      {
+        "visible": 512,
+        "methods": [
+          "decloaker",
+          "trace",
+          "ours"
+        ],
+        "states": [
+          "hiding",
+          "normal"
+        ]
+      }
+    ],
+    [
+      {
+        "visible": 64,
+        "methods": [
+          "ours",
+          "trace",
+          "decloaker"
+        ],
+        "states": [
+          "normal",
+          "hiding"
+        ]
+      },
+      {
+        "visible": 512,
+        "methods": [
+          "decloaker",
+          "ours",
+          "trace"
+        ],
+        "states": [
+          "normal",
+          "hiding"
+        ]
+      }
+    ]
+  ],
+  "timer_control": {
+    "lock": {
+      "created_utc": "2026-12-20T18:51:04.154417+00:00",
+      "boot_id": "af17c8f0-8ae3-48d6-a990-0a478d35ea11",
+      "purpose": "timer-on/off diagnostic after primary matrix; do not subtract or retune primary observations",
+      "warmups_per_mode": 3,
+      "measured_pairs": 10,
+      "sizes": [
+        64,
+        512
+      ],
+      "state": "normal",
+      "order_seed": 20261221,
+      "output_boundary": "before Popen through complete output receipt and alarm parse",
+      "protocol": "same official ELF and fixture; only the two entry timing uprobes enabled/disabled outside the window"
+    },
+    "conditions": [
+      {
+        "visible": 64,
+        "timer_ms": {
+          "n": 10,
+          "median": 500.5447255,
+          "p95": 530.736719,
+          "min": 459.442695,
+          "max": 530.736719
+        },
+        "bare_ms": {
+          "n": 10,
+          "median": 488.2252185,
+          "p95": 526.480637,
+          "min": 459.988139,
+          "max": 526.480637
+        },
+        "paired_ratio": {
+          "n": 10,
+          "median": 1.007251134840312,
+          "p95": 1.1538052267038998,
+          "min": 0.9377865272670914,
+          "max": 1.1538052267038998
+        }
+      },
+      {
+        "visible": 512,
+        "timer_ms": {
+          "n": 10,
+          "median": 1408.2521164999998,
+          "p95": 1432.088734,
+          "min": 1379.410559,
+          "max": 1432.088734
+        },
+        "bare_ms": {
+          "n": 10,
+          "median": 1415.311388,
+          "p95": 1473.509772,
+          "min": 1375.950702,
+          "max": 1473.509772
+        },
+        "paired_ratio": {
+          "n": 10,
+          "median": 0.9927394676339731,
+          "p95": 1.0167671341469326,
+          "min": 0.9672392908747813,
+          "max": 1.0167671341469326
+        }
+      }
+    ],
+    "measured": 40,
+    "warmup": 12
+  },
+  "verification": {
+    "status": "pass",
+    "boots": [
+      "08d92548-763f-4569-b2c9-51cca19a6ec2",
+      "eec81a89-b64f-44cd-b784-c5f650db2e26",
+      "af17c8f0-8ae3-48d6-a990-0a478d35ea11"
+    ],
+    "measured": 360,
+    "warmup": 108,
+    "calibration_batches": 300,
+    "trace_raw_files_hashed": 456,
+    "trace_raw_batches_replayed": 36,
+    "native_serialized_Intervals_equivalence": true,
+    "all_saved_trace_models_and_pvalues_recomputed": true,
+    "constant_packages": true,
+    "clock_decomposition_checked": 468,
+    "source_manifest_sha256": "0aef4fa1437f434cab09c60989231623e3c71098cc5a73159eea680ce6c2bd6b",
+    "analysis_source_sha256": "15e4a5099c012a3080f929e49b4d9b55d2910f32a026c8b38695e6ff38800bbf",
+    "trace_ring_reserve_failures": 0,
+    "decloaker_verbose_listing_coverage_verified": true,
+    "replay_selection": "first and last measured batch of each state/size/boot; first and last calibration batch"
+  }
+}

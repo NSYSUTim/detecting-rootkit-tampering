@@ -1,5 +1,11 @@
 # Detecting Rootkit Tampering
 
+> **Accepted · [eBPF Summit 2027: Security Edition](https://ebpf.io/summit-2027/)**
+>
+> 本專題已獲錄取為 **5 分鐘 Lightning Talk**，預定於 **2027 年 1 月 27 日**分享。
+>
+> 演講題目：*Did userspace see the same files as the kernel? Catching rootkit directory tampering with eBPF*
+
 Uses eBPF to detect hidden or altered entries in Linux directory listings. The detector compares kernel, system-call, and library views and can recover differing entries, including replacements that leave the entry count unchanged.
 
 ## Final report

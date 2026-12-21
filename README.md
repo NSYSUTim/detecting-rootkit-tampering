@@ -9,7 +9,7 @@ Capstone report, *Detecting Directory Entry Hiding and Tampering by Linux Rootki
 - English — [PDF](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.pdf) · [Word](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.docx?raw=true)
 - 中文 — [PDF](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.pdf) · [Word](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.docx?raw=true)
 
-Earlier versions and provenance hashes are listed in [paper/final/](paper/final/README.md).
+The latest report files and their hashes are listed in [paper/final/](paper/final/README.md).
 
 ## Poster and slides
 

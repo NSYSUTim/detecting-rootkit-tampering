@@ -6,4 +6,4 @@
 - 英文：[Word](final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.docx)、[PDF](final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.pdf)
 - [比較結果與可重算記錄](../comparison/three_method_cost_20261220/README.md)
 
-先前版本及來源雜湊保留在 [final/README.md](final/README.md)。
+書面檔案僅保留 2026-12-21 最新版，下載與檔案雜湊見 [final/README.md](final/README.md)。

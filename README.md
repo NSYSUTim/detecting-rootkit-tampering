@@ -4,12 +4,10 @@ Uses eBPF to detect hidden or altered entries in Linux directory listings. The d
 
 ## Final report
 
-Latest Chinese update (2026-12-20) adds the three-method cost comparison, separating startup, normal-baseline construction and complete-check time. The English report remains the 2026-12-07 edition.
+Capstone report, *Detecting Directory Entry Hiding and Tampering by Linux Rootkits: Cross-Layer Consistency Checking with eBPF and Difference Recovery Using IBLT*. The 2026-12-21 edition, in English and Chinese, adds the three-method cost comparison that separates startup, normal-baseline construction and complete-check time, and corrects the library-layer future work: a probe on libc's readdir alone cannot see filtering by a preloaded wrapper, so the probe must sit on the readdir each program actually calls.
 
-Capstone report, *Detecting Directory Entry Hiding and Tampering by Linux Rootkits: Cross-Layer Consistency Checking with eBPF and Difference Recovery Using IBLT* (updated 2026-12-07 with the final title and figures, the library-layer extension, name and file-content recovery, and verified intrusion reports):
-
-- English — [PDF](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.pdf) · [Word](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-07.docx?raw=true)
-- 中文 — [PDF](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-20.pdf) · [Word](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-20.docx?raw=true)
+- English — [PDF](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.pdf) · [Word](paper/final/Project_Final_Report_EN_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.docx?raw=true)
+- 中文 — [PDF](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.pdf) · [Word](paper/final/Project_Final_Report_ZH_B123245021_Wei-Ting_Chiang_Updated_2026-12-21.docx?raw=true)
 
 Earlier versions and provenance hashes are listed in [paper/final/](paper/final/README.md).
 

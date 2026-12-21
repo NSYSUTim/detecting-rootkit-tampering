@@ -1,0 +1,142 @@
+{
+  "status": "pass",
+  "label": "paired_r1",
+  "bpf_startup_ms": 990.250747,
+  "measured": 120,
+  "warmup": 36,
+  "conditions": [
+    {
+      "visible": 64,
+      "filtered": false,
+      "method": "strace",
+      "n": 10,
+      "check_ms": 12.8375695,
+      "request_ms": 29.2333195,
+      "acquire_ms": 4.9437675,
+      "analysis_ms": 7.824605999999999,
+      "alarms": 0
+    },
+    {
+      "visible": 64,
+      "filtered": false,
+      "method": "ebpf_s",
+      "n": 10,
+      "check_ms": 9.5367745,
+      "request_ms": 11.455992,
+      "acquire_ms": 2.598268,
+      "analysis_ms": 6.915503,
+      "alarms": 0
+    },
+    {
+      "visible": 64,
+      "filtered": false,
+      "method": "ebpf_sl",
+      "n": 10,
+      "check_ms": 11.5345175,
+      "request_ms": 13.316628,
+      "acquire_ms": 3.9915005,
+      "analysis_ms": 7.3831235,
+      "alarms": 0
+    },
+    {
+      "visible": 64,
+      "filtered": true,
+      "method": "strace",
+      "n": 10,
+      "check_ms": 13.5795,
+      "request_ms": 33.079460499999996,
+      "acquire_ms": 5.103878,
+      "analysis_ms": 8.322452,
+      "alarms": 10
+    },
+    {
+      "visible": 64,
+      "filtered": true,
+      "method": "ebpf_s",
+      "n": 10,
+      "check_ms": 9.977456,
+      "request_ms": 11.826895,
+      "acquire_ms": 2.6570855,
+      "analysis_ms": 7.3340665,
+      "alarms": 10
+    },
+    {
+      "visible": 64,
+      "filtered": true,
+      "method": "ebpf_sl",
+      "n": 10,
+      "check_ms": 11.5569035,
+      "request_ms": 13.482628,
+      "acquire_ms": 3.747017,
+      "analysis_ms": 7.679188,
+      "alarms": 10
+    },
+    {
+      "visible": 512,
+      "filtered": false,
+      "method": "strace",
+      "n": 10,
+      "check_ms": 51.0814785,
+      "request_ms": 68.35220799999999,
+      "acquire_ms": 10.241385000000001,
+      "analysis_ms": 40.520932,
+      "alarms": 0
+    },
+    {
+      "visible": 512,
+      "filtered": false,
+      "method": "ebpf_s",
+      "n": 10,
+      "check_ms": 41.213809499999996,
+      "request_ms": 43.13486,
+      "acquire_ms": 4.644649,
+      "analysis_ms": 36.7406405,
+      "alarms": 0
+    },
+    {
+      "visible": 512,
+      "filtered": false,
+      "method": "ebpf_sl",
+      "n": 10,
+      "check_ms": 49.9942425,
+      "request_ms": 51.8973725,
+      "acquire_ms": 12.139021499999998,
+      "analysis_ms": 37.722590499999995,
+      "alarms": 0
+    },
+    {
+      "visible": 512,
+      "filtered": true,
+      "method": "strace",
+      "n": 10,
+      "check_ms": 49.799127999999996,
+      "request_ms": 69.67676449999999,
+      "acquire_ms": 9.7778675,
+      "analysis_ms": 40.248286,
+      "alarms": 10
+    },
+    {
+      "visible": 512,
+      "filtered": true,
+      "method": "ebpf_s",
+      "n": 10,
+      "check_ms": 41.539148499999996,
+      "request_ms": 43.76943300000001,
+      "acquire_ms": 4.342792,
+      "analysis_ms": 37.3271655,
+      "alarms": 10
+    },
+    {
+      "visible": 512,
+      "filtered": true,
+      "method": "ebpf_sl",
+      "n": 10,
+      "check_ms": 49.353163499999994,
+      "request_ms": 51.434864,
+      "acquire_ms": 10.9910085,
+      "analysis_ms": 38.459953999999996,
+      "alarms": 10
+    }
+  ],
+  "scope": "one-boot controlled prototype; filter is a test-only shim, not Medusa; same exact S/L streams and unchanged comparison/recovery; BPF compilation and L attachment reported separately"
+}

@@ -58,6 +58,10 @@ Trace uses 100 listings per decision and separately takes about 138.295 s to col
 
 The common comparison covers 64+16 and 512+16 files. At 4096+16, the default Trace collector lost events in pilots, so incomplete runs were kept as diagnostics and not speed-ranked. This is not a 512-file capacity limit of the K–S scanner. The [PID binding correction](comparison/three_method_cost_20261220/PID_FIX_zh-TW.md), failed attempt and full rerun are documented.
 
+## strace-to-eBPF collector pilot
+
+A separate [controlled S–L pilot](comparison/sl_ebpf_pilot_20261221/README.md) publishes 120 timed checks, 36 warmups, raw observations, source snapshots and an offline verifier. For 512 ordinary files plus 16 targets, replacing only the strace syscall collector reduced ready-to-result medians from 51.081/49.799 ms to 41.214/41.539 ms (normal/filtering). Adding outer readdir probes gave 49.994/49.353 ms. BPF initialization and L-probe attachment are reported separately. This is one boot with a test-only filtering shim and explicitly selected symbols; it does not establish automatic full-system coverage. The pilot also confirms that probing libc alone misses filtering performed by the outer wrapper.
+
 ## Review scope
 
 Recovery is limited to identities present in an observed view and depends on IBLT decoding. Incomplete observations are reported separately. The rates above describe the tested conditions. See the [artifact scope](ARTIFACT_SCOPE.md) for the evidence and experiment inventory.

@@ -1,0 +1,116 @@
+{
+  "files": {
+    "VERIFICATION.json": {
+      "bytes": 5130,
+      "sha256": "3db98c10228b0dd54770508e2b5cf50e071afaf6672d1c4b2e8f35504b6634c3"
+    },
+    "measurements.csv": {
+      "bytes": 16593,
+      "sha256": "4603b078bbc2dc2900449109c2d2f79c5aa2700bb3b1187279b98ea208f3adb3"
+    },
+    "evidence.tar.gz": {
+      "bytes": 2349685,
+      "sha256": "2cb7661a587b23d92caafd386a7ed4952cd73559e56ec94ae7170cfab856a0e9"
+    },
+    "README_zh-TW.md": {
+      "bytes": 4368,
+      "sha256": "57af7328be4a816f608b7c3b8e7edc98ae2033d8df53eae113684a99601cf254"
+    },
+    "sources/fixture_filter.c": {
+      "bytes": 404,
+      "sha256": "f10e722f542b2d69927ae4ae1774d203a76dc885724d7fbf07e95357bb48a090"
+    },
+    "sources/library_probe.c": {
+      "bytes": 1407,
+      "sha256": "159e74a47c2911bfdc60295ae0671012fa22e871cc19490d793a6c7dfe565050"
+    },
+    "sources/observer.c": {
+      "bytes": 2317,
+      "sha256": "0664677bc555b7171509b509579ce958bf6080f65131fd0ca6063db58d50971a"
+    },
+    "sources/pilot.py": {
+      "bytes": 10674,
+      "sha256": "80a3f11ee9b824fed421b1610a4b1204eed9097af8094c5561e89cbc9b4881b0"
+    },
+    "sources/src/kicba/__init__.py": {
+      "bytes": 68,
+      "sha256": "05ea9bdc28e39840da039310f9d2bbfb32ea3ced6de78607c8e383672fd87e4c"
+    },
+    "sources/src/kicba/library_consistency.py": {
+      "bytes": 6002,
+      "sha256": "8d9c971596331f4f01a909f4c0d1e06e19034492d63b166d0bbd59448aa6abcf"
+    },
+    "sources/src/kicba/reconciliation.py": {
+      "bytes": 9455,
+      "sha256": "c0aa7f06550ced14b81a379e614ac8b5c14dfea148a30df8c28ccc6c5a112cd0"
+    },
+    "sources/src/kicba/recovery_validation.py": {
+      "bytes": 5615,
+      "sha256": "6a8b599f9dbea204a3022bc1157b8214e78714d684bc9d18a08dece4384fd4cd"
+    },
+    "sources/diagnostic.py": {
+      "bytes": 1311,
+      "sha256": "a4c53de8ecfb6c777ecae038f32bd9050d57fe08506f275000dcb4cf2a975090"
+    },
+    "logs/diagnostic.stdout": {
+      "bytes": 356,
+      "sha256": "07ff1255f19af4c025a68959b84a52f3ef7c35ad17b13ae302433c6a609e026e"
+    },
+    "logs/paired_r1.stdout": {
+      "bytes": 3345,
+      "sha256": "0f974d7cbe586ef1e98e675720419e1a8b8afafeb8507a6cb1a2e32335eaeacb"
+    },
+    "logs/smoke.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/smoke2.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/smoke3.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "logs/smoke4.stdout": {
+      "bytes": 1750,
+      "sha256": "cfaeb25a8374d844ff9ece3afca8b4d00102c094400f16a094e5aaf16cfd0275"
+    },
+    "logs/diagnostic.stderr": {
+      "bytes": 1993,
+      "sha256": "369eaac0bb1f3e9e729497c9ba877339e2ac7807c9ba926099dd5ca63cd5c7f9"
+    },
+    "logs/paired_r1.stderr": {
+      "bytes": 1993,
+      "sha256": "369eaac0bb1f3e9e729497c9ba877339e2ac7807c9ba926099dd5ca63cd5c7f9"
+    },
+    "logs/smoke.stderr": {
+      "bytes": 2684,
+      "sha256": "0780d62d42e5c05e170ab97f476c20cc44af8c37357e3f8f2b77a30fb08caf5b"
+    },
+    "logs/smoke2.stderr": {
+      "bytes": 3212,
+      "sha256": "0a9416ddff4f8ce5c77c7f520631ce756d57793012c8fd22ea3f3c2b2067e2e9"
+    },
+    "logs/smoke3.stderr": {
+      "bytes": 13190,
+      "sha256": "f01cac9f26de1ec1edbb4c42f53d726c28cbf189e475af5b4b7e414edf8421e9"
+    },
+    "logs/smoke4.stderr": {
+      "bytes": 1993,
+      "sha256": "369eaac0bb1f3e9e729497c9ba877339e2ac7807c9ba926099dd5ca63cd5c7f9"
+    },
+    "README.md": {
+      "bytes": 5742,
+      "sha256": "a5a98463e5ba1ae26c1a9b7cb330ca8a4361bebeafe0d277b6cde5c72ff9da18"
+    },
+    "verify_saved.py": {
+      "bytes": 6008,
+      "sha256": "ee960b537addcb7649e9efd23fb2f806312c2a3bf963223b14b072c75b01c87b"
+    },
+    "EVIDENCE_RECEIPT.json": {
+      "bytes": 389,
+      "sha256": "70758368b1dc821480974db37d907636e049fd86804fd9550ff3cbb2fcbd957c"
+    }
+  }
+}

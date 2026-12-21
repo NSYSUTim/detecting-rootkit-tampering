@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "S": 530,
+  "application_L": 514,
+  "libc_return_L": 530,
+  "correct_application_observation_alarm": true,
+  "wrong_libc_observation_alarm": false,
+  "lost": 0,
+  "meaning": "libc probe precedes the fixture filtering wrapper; same eBPF technology but wrong boundary misses the 16 filtered entries",
+  "bpf_startup_ms": 978.366273
+}

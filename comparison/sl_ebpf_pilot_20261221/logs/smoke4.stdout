@@ -1,0 +1,76 @@
+{
+  "status": "pass",
+  "label": "smoke4",
+  "bpf_startup_ms": 1018.713998,
+  "measured": 6,
+  "warmup": 0,
+  "conditions": [
+    {
+      "visible": 64,
+      "filtered": false,
+      "method": "strace",
+      "n": 1,
+      "check_ms": 15.525225,
+      "request_ms": 32.801343,
+      "acquire_ms": 5.675238,
+      "analysis_ms": 9.849987,
+      "alarms": 0
+    },
+    {
+      "visible": 64,
+      "filtered": false,
+      "method": "ebpf_s",
+      "n": 1,
+      "check_ms": 10.115963,
+      "request_ms": 12.180635,
+      "acquire_ms": 2.202179,
+      "analysis_ms": 7.913784,
+      "alarms": 0
+    },
+    {
+      "visible": 64,
+      "filtered": false,
+      "method": "ebpf_sl",
+      "n": 1,
+      "check_ms": 11.869881,
+      "request_ms": 13.534457,
+      "acquire_ms": 4.153961,
+      "analysis_ms": 7.71592,
+      "alarms": 0
+    },
+    {
+      "visible": 64,
+      "filtered": true,
+      "method": "strace",
+      "n": 1,
+      "check_ms": 15.67929,
+      "request_ms": 38.174494,
+      "acquire_ms": 7.504523,
+      "analysis_ms": 8.174767,
+      "alarms": 1
+    },
+    {
+      "visible": 64,
+      "filtered": true,
+      "method": "ebpf_s",
+      "n": 1,
+      "check_ms": 9.872839,
+      "request_ms": 11.921467,
+      "acquire_ms": 2.726259,
+      "analysis_ms": 7.14658,
+      "alarms": 1
+    },
+    {
+      "visible": 64,
+      "filtered": true,
+      "method": "ebpf_sl",
+      "n": 1,
+      "check_ms": 10.878098,
+      "request_ms": 12.692006,
+      "acquire_ms": 3.340004,
+      "analysis_ms": 7.538094,
+      "alarms": 1
+    }
+  ],
+  "scope": "one-boot controlled prototype; filter is a test-only shim, not Medusa; same exact S/L streams and unchanged comparison/recovery; BPF compilation and L attachment reported separately"
+}

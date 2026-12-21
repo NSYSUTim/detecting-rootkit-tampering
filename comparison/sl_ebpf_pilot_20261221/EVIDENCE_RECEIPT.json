@@ -1,0 +1,13 @@
+{
+  "archive": "evidence.tar.gz",
+  "bytes": 2349685,
+  "sha256": "2cb7661a587b23d92caafd386a7ed4952cd73559e56ec94ae7170cfab856a0e9",
+  "measured": 120,
+  "warmup": 36,
+  "kernel": "6.8.0-138-generic",
+  "scope": "one-boot controlled S-L collector pilot, not Medusa or full-system deployment",
+  "post_run_cleanup": {
+    "uprobe_events_empty": true,
+    "kprobe_events_empty": true
+  }
+}

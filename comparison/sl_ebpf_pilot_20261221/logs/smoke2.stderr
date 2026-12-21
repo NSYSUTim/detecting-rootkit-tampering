@@ -1,0 +1,65 @@
+In file included from <built-in>:2:
+In file included from /virtual/include/bcc/bpf.h:12:
+In file included from include/linux/types.h:6:
+In file included from include/uapi/linux/types.h:14:
+In file included from include/uapi/linux/posix_types.h:5:
+In file included from include/linux/stddef.h:5:
+In file included from include/uapi/linux/stddef.h:5:
+In file included from include/linux/compiler_types.h:161:
+include/linux/compiler-clang.h:64:9: warning: '__HAVE_BUILTIN_BSWAP32__' macro redefined [-Wmacro-redefined]
+#define __HAVE_BUILTIN_BSWAP32__
+        ^
+<command line>:4:9: note: previous definition is here
+#define __HAVE_BUILTIN_BSWAP32__ 1
+        ^
+In file included from <built-in>:2:
+In file included from /virtual/include/bcc/bpf.h:12:
+In file included from include/linux/types.h:6:
+In file included from include/uapi/linux/types.h:14:
+In file included from include/uapi/linux/posix_types.h:5:
+In file included from include/linux/stddef.h:5:
+In file included from include/uapi/linux/stddef.h:5:
+In file included from include/linux/compiler_types.h:161:
+include/linux/compiler-clang.h:65:9: warning: '__HAVE_BUILTIN_BSWAP64__' macro redefined [-Wmacro-redefined]
+#define __HAVE_BUILTIN_BSWAP64__
+        ^
+<command line>:5:9: note: previous definition is here
+#define __HAVE_BUILTIN_BSWAP64__ 1
+        ^
+In file included from <built-in>:2:
+In file included from /virtual/include/bcc/bpf.h:12:
+In file included from include/linux/types.h:6:
+In file included from include/uapi/linux/types.h:14:
+In file included from include/uapi/linux/posix_types.h:5:
+In file included from include/linux/stddef.h:5:
+In file included from include/uapi/linux/stddef.h:5:
+In file included from include/linux/compiler_types.h:161:
+include/linux/compiler-clang.h:66:9: warning: '__HAVE_BUILTIN_BSWAP16__' macro redefined [-Wmacro-redefined]
+#define __HAVE_BUILTIN_BSWAP16__
+        ^
+<command line>:3:9: note: previous definition is here
+#define __HAVE_BUILTIN_BSWAP16__ 1
+        ^
+3 warnings generated.
+Exception ignored on calling ctypes callback function: <function PerfEventArray._open_perf_buffer.<locals>.raw_cb_ at 0x7079593bcaf0>
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/bcc/table.py", line 767, in raw_cb_
+    callback(cpu, data, size)
+  File "/home/kicba/sl_ebpf_pilot_20261221/pilot.py", line 32, in receive
+    assert size==24+n
+AssertionError: 
+Exception ignored on calling ctypes callback function: <function PerfEventArray._open_perf_buffer.<locals>.raw_cb_ at 0x7079593bcaf0>
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/bcc/table.py", line 767, in raw_cb_
+    callback(cpu, data, size)
+  File "/home/kicba/sl_ebpf_pilot_20261221/pilot.py", line 32, in receive
+    assert size==24+n
+AssertionError: 
+Traceback (most recent call last):
+  File "/home/kicba/sl_ebpf_pilot_20261221/pilot.py", line 143, in <module>
+    if __name__=='__main__':main()
+  File "/home/kicba/sl_ebpf_pilot_20261221/pilot.py", line 127, in main
+    result=observe(observer,method,fixture,filtered,folder,seeds)
+  File "/home/kicba/sl_ebpf_pilot_20261221/pilot.py", line 76, in observe
+    s=[r for r in observer.records if r[0]==1];assert s and s[-1][3]==0
+AssertionError
